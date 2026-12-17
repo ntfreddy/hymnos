@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SynthesiaMetadata Version="1">
+  <Songs>
+    <Song UniqueId="f613833e651ea9aa51d849abb958dd14" Title="HYM 001 HL 585 Tintin pièce" HandParts="16d55a47ab2d524b062632dde143ffd6;dbf76cb707200f329cb58173c377c591;ea9692467c2d09e06c6fc149f8463405" Parts="t0:RA t1:LA" Difficulty="5" Subtitle="Level 05" />
+  </Songs>
+  <Groups>
+    <Group Name="Hymnos">
+      <Song UniqueId="f613833e651ea9aa51d849abb958dd14" />
+    </Group>
+  </Groups>
+</SynthesiaMetadata>
