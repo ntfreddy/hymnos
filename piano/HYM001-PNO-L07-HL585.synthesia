@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SynthesiaMetadata Version="1">
   <Songs>
-    <Song UniqueId="9cf3563e0e05d12ce4511f35ee700606" Title="HYM 001 HL 585 Tintin pièce" FingerHints="68----796806080--796868068----79680606067067068067060--680---670---68--09876060--680---680---6069--686960 t1: 5521552155215531552155215421553155215521234555315521553155315521" HandParts="becd64dfb83ffa10354b90301590de7a;5d501ea34dcddc633c60ab75ab8f09c4;486e5a293bfd8f613b6d30b490d85605" Parts="t0:RA t1:LA" Difficulty="7" Subtitle="Level 07" />
+    <Song UniqueId="9cf3563e0e05d12ce4511f35ee700606" Title="HYM 001 HL 585 Tintin pièce" FingerHints="68----796806080--796868068----79680606067067068067060--680---670---68--09876060--680---680---6069--686960 t1: 5521552155215531552155215421553155215521234555315521553155315521" HandParts="becd64dfb83ffa10354b90301590de7a;5d501ea34dcddc633c60ab75ab8f09c4;486e5a293bfd8f613b6d30b490d85605" Parts="t0:RA t1:LA" Difficulty="70" Subtitle="Level 07" />
   </Songs>
   <Groups>
     <Group Name="Hymnos">
