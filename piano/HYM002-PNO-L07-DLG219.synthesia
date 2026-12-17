@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SynthesiaMetadata Version="1">
+  <Songs>
+    <Song UniqueId="aee37b5159a8f0f9bd432ef404545aba" Title="DLG 219 Ô Seigneur, entends (Difficile)" FingerHints="68 m2: 6769697969686860----6796706868--676968680670 t1: 5521 m2: 5531 m3: 5531 m4: 5521 m5: 5531 m6: 5531 m7: 5521531---5521 m9: 5531 m10: 5521" HandParts="6af014b4c516867af3a4758459213e12;6a080b5af9ebd9f3db33d6f3ed036ad8;ad6b25431eecffc2f45f43e2a68e62e5" Parts="t0:RA t1:LA" />
+  </Songs>
+  <Groups>
+    <Group Name="piano">
+      <Song UniqueId="aee37b5159a8f0f9bd432ef404545aba" />
+    </Group>
+  </Groups>
+</SynthesiaMetadata>
