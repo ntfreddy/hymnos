@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SynthesiaMetadata Version="1">
+  <Songs>
+    <Song UniqueId="7472cc9a2c383b2a4176b0fc344a1224" Title="HYM 006 SDAH 663 Amen F." Difficulty="60" Subtitle="Level 06" FingerHints="680679680679688067s8060670680679680679688067s8060670 t1: 1313241513132415" HandParts="b796a09875d7c9b6975b6f065f48b8b7;5d7ff3e9c2977524bf8842ac06dd8147;fd5c927dbe4cf2892cddb59baa979a53" Parts="t0:RA t1:LA" />
+  </Songs>
+  <Groups>
+    <Group Name="Hymnos">
+      <Song UniqueId="7472cc9a2c383b2a4176b0fc344a1224" />
+    </Group>
+  </Groups>
+</SynthesiaMetadata>

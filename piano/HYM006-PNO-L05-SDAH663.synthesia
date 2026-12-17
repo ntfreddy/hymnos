@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SynthesiaMetadata Version="1">
   <Songs>
-    <Song UniqueId="06fefefd81a507cc833d74c76afc52fa" Title="HYM 005 JEM 297 Père, unis nous tous" Difficulty="60" Subtitle="Level 06" FingerHints="680680680680680680680670967068088680680670668068068068068068068068060876670 t1: 5522132153221252112342155" HandParts="9a29b53047b1290add2493a7d7e8b0df;a60bf0a3892f696b925e3a5f92a8fbfb;58d8c5aef277a96b60d2547e272a3d28" Parts="t0:RA t1:LA" />
+    <Song UniqueId="5ea2874bc14f8a0b394475a96d902306" Title="HYM 006 SDAH 663 Amen F." Difficulty="50" Subtitle="Level 05" FingerHints="680679680679688067s8060670680679680679688067s8060670 t1: 1313241513132415" HandParts="b796a09875d7c9b6975b6f065f48b8b7;5d7ff3e9c2977524bf8842ac06dd8147;fd5c927dbe4cf2892cddb59baa979a53" Parts="t0:RA t1:LA" />
   </Songs>
   <Groups>
     <Group Name="Hymnos">
-      <Song UniqueId="06fefefd81a507cc833d74c76afc52fa" />
+      <Song UniqueId="5ea2874bc14f8a0b394475a96d902306" />
     </Group>
   </Groups>
 </SynthesiaMetadata>
