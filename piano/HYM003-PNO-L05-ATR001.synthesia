@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SynthesiaMetadata Version="1">
+  <Songs>
+    <Song UniqueId="17bf4da3b5ed0f5b0a657628021d52b4" Title="HYM 003 ATR 001 Dieu d'amour" Difficulty="50" Subtitle="Level 05" FingerHints="67096766678986709676867890669876797909876709676767899 t1: 5215214215215215214215215215214215215215215215215215215215215215215215215215215215215215215215215" HandParts="d074a1fca8c2cb61d60c2d3741ba0354;fd85fc2376be7edfe6985cff322f7339;1d418d984ed6a939c587d68cca0a683b" Parts="t0:RA t1:LA" />
+  </Songs>
+  <Groups>
+    <Group Name="Hymnos">
+      <Song UniqueId="17bf4da3b5ed0f5b0a657628021d52b4" />
+    </Group>
+  </Groups>
+</SynthesiaMetadata>
