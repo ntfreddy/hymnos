@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SynthesiaMetadata Version="1">
   <Songs>
-    <Song UniqueId="2f0bc4e11404699202d5eff757098a32" Title="HYM 002 DLG 219 Ô Seigneur, entends" Difficulty="60" Subtitle="Level 06" FingerHints="68 m2: 6769697969686860----6796706868--676968680670 t1: 5521553155315521553155315531532155315521" HandParts="10517dc32b8035c3034d2d58079fd3f2;60611c9016efa32cd6f6a10d37903417;4bc9297d9bb901e7b0d3a10980ba93c4" Parts="t0:RA t1:LA" />
+    <Song UniqueId="2f0bc4e11404699202d5eff757098a32" Title="HYM 002 DLG 219 Ô Seigneur, entends" Difficulty="60" Subtitle="Level 06" FingerHints="68 m2: 6769697969686860----6796706868--676968680670 t1: 5521553155315521553155315531552155315521" HandParts="10517dc32b8035c3034d2d58079fd3f2;60611c9016efa32cd6f6a10d37903417;4bc9297d9bb901e7b0d3a10980ba93c4" Parts="t0:RA t1:LA" />
   </Songs>
   <Groups>
     <Group Name="Hymnos">
