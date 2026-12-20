@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SynthesiaMetadata Version="1">
+  <Songs>
+    <Song UniqueId="1bcdfbf8ab667aa838bbc488cf105072" Title="HYM 007 DLG 216 Viens dans mon coeur" Difficulty="50" Subtitle="Level 05" />
+  </Songs>
+  <Groups>
+    <Group Name="Hymnos">
+      <Song UniqueId="1bcdfbf8ab667aa838bbc488cf105072" />
+    </Group>
+  </Groups>
+</SynthesiaMetadata>
