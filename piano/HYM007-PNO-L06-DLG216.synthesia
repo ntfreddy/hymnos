@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SynthesiaMetadata Version="1">
   <Songs>
-    <Song UniqueId="310ed76c0609a6f57c3f16e0defb6e55" Title="HYM 007 DLG 216 Viens dans mon coeur" Difficulty="60" Subtitle="Level 06" />
+    <Song UniqueId="310ed76c0609a6f57c3f16e0defb6e55" Title="HYM 007 DLG 216 Viens dans mon coeur" Difficulty="60" Subtitle="Level 06" FingerHints="680------670680------6707960670670680600678979660--69707606978679676860607969 t1: 5521---5522---5531---5531---5531---5531---5531---5521---5531---5521---5521---5521---5531---5521---5531---5521" HandParts="5166117677ca03167b5c4ac7d278903c;a6aed1e4ed6f73c0568bd6e37e202146;8a2d27cfe7f974d6a659ac0d43b428ca" Parts="t0:RA t1:LA" />
   </Songs>
   <Groups>
     <Group Name="Hymnos">
